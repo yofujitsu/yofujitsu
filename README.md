@@ -10,7 +10,7 @@
 <div align="center">
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,js,ts,spring,react,vite,postgres,docker,kubernetes,redis,kafka,grafana"/>
+    <img src="https://skillicons.dev/icons?i=java,rust,ts,spring,react,vite,postgres,docker,kubernetes,redis,kafka,grafana"/>
   
   </a>
 </p>
