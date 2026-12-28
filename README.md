@@ -18,10 +18,3 @@
 </div>
 
 ---
-
-<div align="center">
-
-[![Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/yofujitsu/)
-[![Email](https://skillicons.dev/icons?i=gmail)](mailto:yofujitsuuu@gmail.com)
-
-</div>
